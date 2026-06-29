@@ -1,0 +1,6 @@
+{
+  "name": "Harsh Vardhan Portfolio",
+  "description": "A premium, responsive portfolio website for Harsh Vardhan, built with React, Tailwind CSS, and Framer Motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

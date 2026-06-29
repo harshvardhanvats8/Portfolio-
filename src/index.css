@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  cursor: none; /* Hide default cursor if using custom cursor */
+}
+
+@media (max-width: 768px) {
+  body {
+    cursor: auto;
+  }
+}
